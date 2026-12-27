@@ -1,0 +1,38 @@
+# Vendor Payment Delay Analysis
+
+## Background
+Vendors are complaining about late payments. The finance team wants to know how serious the delay is, why it happens and what to fix first.
+
+## Objective
+Use SQL to find the causes of payment delay, then present the results in a Tableau dashboard.
+
+## Dataset
+
+| Table | Description | Columns |
+|---|---|---|
+| invoices | Bills received from vendors | invoice_id, invoice_number, vendor_id, invoice_date, due_date, amount, status, hold_reason |
+| vendors | Vendor details | vendor_id, vendor_name, category, payment_terms_days |
+| payments | Payments made against invoices | payment_id, invoice_id, payment_date, amount_paid |
+
+**Relationships**
+- `vendors.vendor_id` → `invoices.vendor_id`
+- `invoices.invoice_id` → `payments.invoice_id`
+
+## Business Questions
+1. How serious is the late payment problem?
+2. Which vendors need attention first?
+3. Is the delay getting better or worse over time?
+4. Why are invoices getting stuck?
+5. How much is still unpaid and already overdue?
+6. Are any invoices paid twice or paid the wrong amount?
+7. What two or three changes should be made next month?
+
+## Approach
+1. Check data quality
+2. Define the key measures, such as what counts as a late payment
+3. Answer each question with SQL
+4. Build a Tableau dashboard
+5. Summarise findings and recommendations
+
+## Tools
+SQL Server (SSMS), Tableau
