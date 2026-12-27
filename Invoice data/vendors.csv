@@ -1,0 +1,51 @@
+vendor_id,vendor_name,category,payment_terms_days
+V001,Khan Traders,Office supplies,15
+V002,Patil Industries,Raw materials,15
+V003,Desai Traders,Raw materials,30
+V004,Gupta Enterprises,Facilities,60
+V005,Sharma Logistics,Logistics,60
+V006,Sharma Industries,Raw materials,60
+V007,Joshi Industries,Logistics,45
+V008,Patil Enterprises,IT services,30
+V009,Khan Logistics,Marketing,30
+V010,Nair Solutions,Office supplies,45
+V011,Shah Traders,Raw materials,60
+V012,Joshi Solutions,Logistics,60
+V013,Mehta Logistics,Logistics,15
+V014,Sharma Solutions,Office supplies,60
+V015,Patil Traders,IT services,45
+V016,Desai Solutions,IT services,60
+V017,Desai Enterprises,Facilities,15
+V018,Gupta Industries,Marketing,15
+V019,Iyer Traders,Raw materials,45
+V020,Nair Enterprises,Logistics,45
+V021,Iyer Solutions,Raw materials,60
+V022,Gupta Traders,Raw materials,60
+V023,Sharma Enterprises,Office supplies,15
+V024,Joshi Logistics,Logistics,60
+V025,Iyer Logistics,Marketing,15
+V026,Nair Industries,Office supplies,45
+V027,Patil Solutions,Marketing,60
+V028,Shah Industries,Logistics,60
+V029,Khan Solutions,Marketing,45
+V030,Shah Solutions,Office supplies,60
+V031,Gupta Logistics,Logistics,30
+V032,Khan Enterprises,Raw materials,15
+V033,Mehta Solutions,Facilities,15
+V034,Iyer Industries,IT services,45
+V035,Shah Enterprises,IT services,30
+V036,Sharma Traders,Facilities,60
+V037,Patil Logistics,Facilities,15
+V038,Joshi Traders,IT services,60
+V039,Nair Logistics,Facilities,45
+V040,Gupta Solutions,IT services,60
+V041,Desai Industries,Raw materials,45
+V042,Desai Logistics,Marketing,60
+V043,Iyer Enterprises,Logistics,60
+V044,Mehta Enterprises,IT services,30
+V045,Shah Logistics,Office supplies,30
+V046,Mehta Traders,IT services,30
+V047,Joshi Enterprises,Marketing,30
+V048,Mehta Industries,Office supplies,60
+V049,Nair Traders,Raw materials,30
+V050,Khan Industries,Logistics,45
