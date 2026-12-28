@@ -29,9 +29,6 @@ I broke the problem into seven simple questions.
 6. **Is anything paid twice or wrongly?** I looked for repeated invoices and compared the paid amount with the invoice amount.
 7. **What should change next month?** I used the answers above to decide the actions.
 
-## Tableau Analysis
-In progress. The dashboard link will be added here.
-
 ## Recommendations
 1. Pay high-amount overdue invoices and those due soon first.
 2. Resolve queries for vendors with the most pending invoices and amount.
@@ -43,5 +40,5 @@ In progress. The dashboard link will be added here.
 
 ## Author
 **Akash Yadav**
-- LinkedIn: [your-profile-link](https://www.linkedin.com/in/your-id)
-- Email: your-email@example.com
+- LinkedIn: https://www.linkedin.com/in/akash155/
+- Email: akash75520@gmail.com
