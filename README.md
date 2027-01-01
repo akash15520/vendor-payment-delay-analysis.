@@ -29,6 +29,15 @@ I broke the problem into seven simple questions.
 6. **Is anything paid twice or wrongly?** I looked for repeated invoices and compared the paid amount with the invoice amount.
 7. **What should change next month?** I used the answers above to decide the actions.
 
+## Tableau dashboard
+I built a dashboard [dashboard analysis].(dashboard%20analysis.png) so the manager can see the problem on one screen.
+
+Business summary: total invoices, vendors, total, amount paid and unpaid
+Late %: Percentage of paid invoices that were paid late
+Monthly trend: Whether late payments are increasing or decreasing
+Hold reasons: why unpaid invoices are being held
+Top vendors The 10 vendors with the highest unpaid amount
+
 ## Recommendations
 1. Pay high-amount overdue invoices and those due soon first.
 2. Resolve queries for vendors with the most pending invoices and amount.
