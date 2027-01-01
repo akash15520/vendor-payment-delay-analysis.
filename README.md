@@ -30,7 +30,7 @@ I broke the problem into seven simple questions.
 7. **What should change next month?** I used the answers above to decide the actions.
 
 ## Tableau dashboard
-I built a dashboard [dashboard analysis].(dashboard%20analysis.png) so the manager can see the problem on one screen.
+I built a dashboard ![Dashboard analysis](dashboard%20analysis.png) so the manager can see the problem on one screen.
 
 Business summary: total invoices, vendors, total, amount paid and unpaid
 Late %: Percentage of paid invoices that were paid late
