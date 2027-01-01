@@ -21,13 +21,15 @@ Three tables:
 ## Approach
 I broke the problem into seven simple questions.
 
-1. **How serious is the delay?** I compared the payment date with the due date for paid invoices.
-2. **Which vendors need attention first?** I grouped unpaid invoices by vendor and checked their count and amount.
-3. **Is the delay getting better or worse?** I compared the late payment percentage month by month.
-4. **Why are invoices stuck?** I grouped unpaid invoices by hold reason.
-5. **How much is unpaid and overdue?** I checked which unpaid invoices have crossed their due date.
-6. **Is anything paid twice or wrongly?** I looked for repeated invoices and compared the paid amount with the invoice amount.
-7. **What should change next month?** I used the answers above to decide the actions.
+"Payments are late" is too big to solve in one go, so I split it into seven questions.
+
+**How serious is the delay? I checked which paid invoices were paid after their due date.
+**Which vendors need attention first? I looked at who has the most unpaid invoices and money.
+**Is it getting better or worse? I compared the share of late payments month by month.
+**Why are invoices stuck? I grouped the unpaid ones by hold reason.
+**How much is overdue? I picked out unpaid invoices that have crossed their due date.
+**Did we pay anything twice or wrongly? I looked for repeated invoices and compared what was paid with what was billed.
+**What should change next month? I used the answers above to decide.
 
 ## Tableau dashboard
 I built a dashboard ![Dashboard analysis](dashboard%20analysis.png) so the manager can see the problem on one screen.
